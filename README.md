@@ -12,6 +12,18 @@ Three skills that let you hand an AI a folder of footage and get back a finished
 
 These came out of a month of real editing with an AI: every rule in them was learned from a note on an actual cut.
 
+## Your first edit with Claude
+
+You can skip the GitHub account. Make a folder called **My First Edit** on your Mac or Linux computer. If you have a clip handy, put a copy in there.
+
+Open the Claude desktop app and choose **Code**. Under the message box, choose **Local**, then open your **My First Edit** folder. The kit is free. Claude’s Code tab requires a paid plan. [Get the app and see Claude’s setup guide.](https://code.claude.com/docs/en/desktop-quickstart)
+
+Paste this message. If you already use another assistant that can read files and run commands on your computer, you can open the folder there and use the same message.
+
+    Help me make my first edit with Vibe Video. Start by asking what I filmed. Ask me one question at a time.
+
+    Get the kit from https://github.com/efarewell/vibe-editing-kit in the folder I opened. Read its instructions and handle the setup. Ask before installing anything. Help me find my footage and gather the logos, fonts and other files my video needs. Tell me what’s missing in plain English. Show me a first cut to watch before making anything final.
+
 ## What you need
 
 - A Mac or Linux machine with `ffmpeg` and Python 3.10 or later
