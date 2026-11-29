@@ -2,13 +2,14 @@
 
 By Eric Farewell. [ericfarewell.com](https://ericfarewell.com)
 
-Three skills that let you hand an AI a folder of footage and get back a finished, reviewed video. You do the watching and the deciding. The AI does the editing, in plain language, and shows you a draft before anything is final.
+Four skills that let you hand an AI a folder of footage, get back a finished, reviewed video, and get it in front of people. You do the watching and the deciding. The AI does the editing, in plain language, and shows you a draft before anything is final.
 
 | Skill | You give it | You get back |
 | --- | --- | --- |
 | `longform` | A multi-camera podcast recording | A proof to mark up, a trailer open, name titles, a timeline for your editor, shorts |
 | `reel` | One talking-head video, or a moment from a podcast | A captioned vertical reel with a name title and end card |
 | `testimonial` | Sit-down interviews plus footage from a retreat or event | Long, short and extended cuts, horizontal and vertical |
+| `publish` | A finished, approved video | Titles and descriptions, the podcast episode, the video upload, and shorts on a schedule |
 
 These came out of a month of real editing with an AI: every rule in them was learned from a note on an actual cut.
 
@@ -35,7 +36,7 @@ You don't need to read the tools. Give your assistant this, with your own folder
     I want to use Vibe Video to edit a video. The kit is in <path to this folder>.
     Read README.md and shared/SPINE.md first, then the SKILL.md for the job:
     longform for a multi-camera podcast, reel for one talking-head clip,
-    testimonial for interviews plus event footage.
+    testimonial for interviews plus event footage, publish for getting a finished video out.
     My footage is in <path to footage>. My brand pack is in <path to brand pack>.
     Check the brand pack before anything else and tell me in plain words what is missing.
     Do every step yourself, tell me how long each stage will take, and show me a
@@ -61,7 +62,7 @@ If Resolve refuses the `.fcpxml`, import the Premiere `.xml` instead. Resolve re
 
 - B-roll in reels and long-form episodes
 - Travel videos without sit-down interviews
-- Automatic posting. The skills prepare; you publish
+- Posting on its own. The publish skill prepares everything and stops at the last click; you say yes
 
 ## Credit and license
 

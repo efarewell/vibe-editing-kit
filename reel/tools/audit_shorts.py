@@ -60,7 +60,7 @@ def main():
         posts = by_file.get(rel, [])
         if not posts and any(Path(rel).match(g['glob']) or __import__('fnmatch').fnmatch(rel, g['glob']) for g in ign): continue
         states = [(pending or {}).get(str(u), po.get('status', '?')) for po in posts for u in po.get('post_ids', [])]
-        bucket = 'NOT SCHEDULED' if not posts else ('NOT YET PUBLISHED' if any(s in ('pending', 'draft') for s in states) else 'ALREADY PUBLISHED')
+        bucket = 'NOT SCHEDULED' if not posts else ('NOT YET PUBLISHED' if any(s in ('pending', 'draft', 'scheduled', 'held') for s in states) else 'ALREADY PUBLISHED')
         rows[bucket].append((rel, lvl, d, how, sorted({po['publish_at'][:10] for po in posts})))
     print(f'Latest material fix: level {LATEST} ({[f for f in QF["fixes"] if f["level"] == LATEST][0]["what"]})')
     for k, v in rows.items():

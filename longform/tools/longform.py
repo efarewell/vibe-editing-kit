@@ -24,6 +24,7 @@ Commands (all take --ep <episode folder>; most take --section N, default 1):
   proof        low-res review video (only changed parts re-render)
   final        full-quality video
   export       timeline of the same cut for Final Cut Pro, Premiere Pro and DaVinci Resolve
+  captions     an .srt caption file of the cut, for the video host
   clip         vertical clip of a range, ready for the reel skill
 """
 import argparse, hashlib, json, math, os, re, shutil, subprocess, sys, time, wave
@@ -1481,6 +1482,16 @@ def write_xmeml(ep, edl, TL, root, out):
                    '</sequence></xmeml>\n')
 
 
+def cmd_captions(ep, a):
+    """a caption file for the video host (YouTube and others read .srt). The full episode carries no burned-in captions."""
+    ep.need_section(); edl = load_edl(ep); rows = []
+    for c in caption_cues(ep, edl):
+        t = src_to_out(edl, c['s']); rows.append((t, t + (c['e'] - c['s']), c['text']))
+    out = ep.dir / f'{sec_name(ep)} captions.srt'; write_srt(out, rows)
+    print(f'DONE captions: {out.name} ({len(rows)} lines). Times match this cut, including the open. '
+          'If the owner trims in their editor afterwards, make the file again or let the host caption it.')
+
+
 EDITORS = {'fcp': ('Final Cut Pro', 'fcpxml'), 'premiere': ('Premiere Pro', 'xml'), 'resolve': ('DaVinci Resolve', 'fcpxml')}
 
 
@@ -1532,6 +1543,7 @@ def main():
     add('open', cmd_open, (['--intro-src'], dict(dest='intro_src')), (['--intro-cam'], dict(dest='intro_cam')),
         (['--no-intro'], dict(action='store_true', dest='no_intro')), (['--clear'], dict(action='store_true')))
     add('export', cmd_export, (['--editor'], dict(choices=['fcp', 'premiere', 'resolve', 'all'], default='all')), (['--media-root'], dict(dest='media_root')))
+    add('captions', cmd_captions)
     add('fcpxml', cmd_fcpxml, (['--mac-dir'], dict(dest='mac_dir')))
     add('clip', cmd_clip, (['--from'], dict(dest='frm', required=True)), (['--to'], dict(required=True)), (['--out'], {}),
         (['--speaker'], {}), (['--proof'], dict(action='store_true')))

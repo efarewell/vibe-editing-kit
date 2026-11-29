@@ -87,7 +87,7 @@ The owner reviews every episode. Nothing goes to full quality until they have wa
 
 **13. Shorts.** From `script`, choose moments that stand alone: one idea, a strong first line, a complete thought, 30 to 60 seconds. Show the list with times before cutting. `clip --from 12:40 --to 13:25` makes a vertical clip that stays on whoever is talking. Hand each to the reel skill for captions, title and end card.
 
-**14. Audio episode.** If the owner publishes an audio podcast, pull the audio from their final export and master it: integrated -16 LUFS, true peak no higher than -1 dBFS, 44.1 kHz stereo MP3 at 192 kbps, with show art and ID3 tags. Measure the result before uploading. Stop on the host's review screen until the owner says publish.
+**14. Publish.** When the owner has exported the final and said it's done, move to the publish skill (`publish/SKILL.md`): the audio podcast episode, the video upload with chapters and captions, and the shorts on a schedule. Nothing goes out without the owner's yes.
 
 **15. Learn.** Add every ruling from the session to the learnings file.
 

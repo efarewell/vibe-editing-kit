@@ -19,6 +19,9 @@ Version one, built 2026-11-29. This is an honest record, so you know what to tru
 | Testimonial: edit engine | Rebuilt a real five-cut project from its plan. All five edit lists came out byte for byte identical to the original tool's |
 | Testimonial: rule checks | Lint and the no-silent-talking check both pass on those edit lists |
 | Testimonial: brand | End card and caption style take logo, fonts, accent color and web address from the brand pack |
+| Publish: podcast audio | A finished video became a tagged MP3 with art at -16.3 LUFS and -1.5 dBFS true peak. Non-square art is refused |
+| Publish: post record | Added, held and listed a post in the manifest. The shorts audit reads it |
+| Publish: caption file | An .srt written for a full 38 minute cut, with times starting after the open |
 | Privacy | No names, places, accounts or local paths from the source project remain in any file |
 
 ## Not yet tested
@@ -28,6 +31,8 @@ Version one, built 2026-11-29. This is an honest record, so you know what to tru
 - **The early long-form steps** (probe, sync, audio, turns, transcribe, plan) in this copy. They are unchanged from the working tool apart from where the speech models live.
 - **A full testimonial render** through `build.py` with a new brand pack. The pieces that changed were tested one by one.
 - **A second splash-free path.** An episode with no trailer and no intro has no open, which is the behavior from before this version.
+
+- **The publish steps on live accounts.** The podcast and scheduler guidance comes from publishing real episodes and a real batch of shorts by hand and through a scheduler, before this kit existed. The video host steps in `publish/reference/video.md` are general practice and have not been run with this kit.
 
 ## First things to try
 

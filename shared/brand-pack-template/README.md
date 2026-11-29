@@ -32,6 +32,7 @@ It prints a plain list of what is missing, or "Brand pack complete."
 - **titles**: full name and role for each person, for example `"Jordan Reyes": "Host"`.
 - **logo_words**: when a speaker says one of these, a reel shows the logo.
 - **emphasis**: words worth the accent color in testimonial captions.
+- **handles** (optional): each person's social handle, for credits and collaborator invites, for example `"Jordan Reyes": "jordanreyes"`. Never guess one.
 - **pronunciations**: unusual names the caption aligner does not know, spelled in CMU phones.
 
 ## No splash yet?

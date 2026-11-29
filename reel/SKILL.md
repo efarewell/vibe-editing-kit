@@ -70,7 +70,7 @@ See `reference/captions.md` for the cut-point rules, the recipe fields and the q
 
 ## After approval
 
-When a batch is approved, write a title and description for each platform in the brand's established voice (read the account's existing posts first and match them), and prepare the schedule at the account's proven best time. Scheduling and posting need the owner's yes. Record which file is behind which post, so a later fix can be swapped in before it publishes.
+When a batch is approved, move to the publish skill (`publish/SKILL.md`): captions for each platform in the account's own voice, the schedule, and the record of which file is behind which post. Scheduling and posting need the owner's yes.
 
 ## Requirements
 
