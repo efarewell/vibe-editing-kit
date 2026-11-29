@@ -14,15 +14,15 @@ These came out of a month of real editing with an AI: every rule in them was lea
 
 ## Your first edit with Claude
 
-You can skip the GitHub account. Make a folder called **My First Edit** on your Mac or Linux computer. If you have a clip handy, put a copy in there.
+If you got the starter folder from my site, unzip it and open **My First Edit**. If you already downloaded this repository, use its folder. You can skip the GitHub account.
 
-Open the Claude desktop app and choose **Code**. Under the message box, choose **Local**, then open your **My First Edit** folder. The kit is free. Claude’s Code tab requires a paid plan. [Get the app and see Claude’s setup guide.](https://code.claude.com/docs/en/desktop-quickstart)
+1. Put a copy of a clip in **Footage**.
+2. In the Claude desktop app, choose **Code**, then **Local** and open the whole kit folder.
+3. Tell Claude, **Help me edit my video.**
 
-Paste this message. If you already use another assistant that can read files and run commands on your computer, you can open the folder there and use the same message.
+The folder includes instructions Claude reads when you open it. Claude can help you gather your brand files before you install the editing tools. You’ll need your own complete brand pack to get a proof. The kit is free. Claude’s Code tab requires a paid plan. [See Claude’s desktop setup guide.](https://code.claude.com/docs/en/desktop-quickstart)
 
-    Help me make my first edit with Vibe Video. Start by asking what I filmed. Ask me one question at a time.
-
-    Get the kit from https://github.com/efarewell/vibe-editing-kit in the folder I opened. Read its instructions and handle the setup. Ask before installing anything. Help me find my footage and gather the logos, fonts and other files my video needs. Tell me what’s missing in plain English. Show me a first cut to watch before making anything final.
+If you use another assistant that can run commands on your Mac or Linux computer, open the kit folder there and ask it to read CLAUDE.md and help you edit your video.
 
 ## What you need
 
