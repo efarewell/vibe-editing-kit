@@ -1,0 +1,11 @@
+{
+  "video": "clip.mp4",
+  "words": "words.json",
+  "brand": "../../my-brand-pack",
+  "out": "out/my-first-reel.mp4",
+  "style": "bold",
+  "keep_sentences": "all",
+  "keep_pause": 0.26,
+  "end_card_secs": 1.8,
+  "title": {"name": "Jordan Reyes", "start": 0.8, "secs": 4.8}
+}

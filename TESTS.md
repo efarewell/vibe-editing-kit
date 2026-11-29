@@ -1,0 +1,36 @@
+# What has been tested
+
+Version one, built 2026-11-29. This is an honest record, so you know what to trust and what to try first.
+
+## Tested and passing
+
+| What | How |
+| --- | --- |
+| Brand checker | Refuses the empty template with a full list of what is missing. Passes a complete pack. Rejects a sting that is the same file as the splash |
+| Long-form: name titles | Placed on a first sustained close-up, drawn into the proof and the final, checked by eye |
+| Long-form: trailer, splash, intro, sting | Built on a 100 second slice of a real four-camera episode. Order, caption and logo checked by eye. Picture and sound within 3 ms at the end |
+| Long-form: trailer music | Bed measured about 13 dB under dialogue level and silent before the last line starts |
+| Long-form: notes after an open | A "cut 2 seconds" note at a proof time landed on the right footage with the open in front |
+| Long-form: proof and final | Both rendered with the open and titles. Frame count and audio length match |
+| Long-form: timelines | Final Cut Pro, Premiere Pro and DaVinci Resolve files written from one cut. All three are well-formed and load in OpenTimelineIO with the right clip counts and length |
+| Long-form: vertical clip | Cut from the episode, then titled with the shared title tool |
+| Reel: word timing | Parakeet timed 112 words of a real 37 second clip in about 4 seconds |
+| Reel: render | Captions, name title, logo and end card from a test brand pack. Drift between picture and sound 3 ms |
+| Testimonial: edit engine | Rebuilt a real five-cut project from its plan. All five edit lists came out byte for byte identical to the original tool's |
+| Testimonial: rule checks | Lint and the no-silent-talking check both pass on those edit lists |
+| Testimonial: brand | End card and caption style take logo, fonts, accent color and web address from the brand pack |
+| Privacy | No names, places, accounts or local paths from the source project remain in any file |
+
+## Not yet tested
+
+- **Opening the timelines in Premiere Pro and DaVinci Resolve.** The files are valid, but neither app has imported one yet. Final Cut Pro's format is the one used on real episodes, and this version adds the open and titles to it, which also has not been opened in Final Cut.
+- **`setup.sh` from start to finish on a clean machine.** Every download address was checked and one model was fetched and used.
+- **The early long-form steps** (probe, sync, audio, turns, transcribe, plan) in this copy. They are unchanged from the working tool apart from where the speech models live.
+- **A full testimonial render** through `build.py` with a new brand pack. The pieces that changed were tested one by one.
+- **A second splash-free path.** An episode with no trailer and no intro has no open, which is the behavior from before this version.
+
+## First things to try
+
+1. Run `./setup.sh` on your machine and tell the kit's author what broke.
+2. Export one episode and open the timeline in your editor.
+3. Build your brand pack and render one short.

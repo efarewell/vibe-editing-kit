@@ -1,0 +1,33 @@
+{
+  "name": "Your Brand",
+  "url": "yourbrand.com",
+  "colors": {
+    "background": "#000000",
+    "text": "#FFFFFF",
+    "accent": "#000000"
+  },
+  "fonts": {
+    "caption": "fonts/YourFont-Bold.ttf",
+    "caption_family": "Your Font Bold",
+    "heading": "fonts/YourFont-Bold.ttf",
+    "body": "fonts/YourFont-Medium.ttf"
+  },
+  "logo": "logo/logo-on-light.png",
+  "logo_dark": "logo/logo-on-dark.png",
+  "splash": "splash/splash.mov",
+  "sting": "splash/sting.mov",
+  "end_card": {
+    "lines": [],
+    "url": "yourbrand.com",
+    "bg": "#000000",
+    "logo": "logo/logo-on-dark.png",
+    "url_color": "#FFFFFF"
+  },
+  "titles": {
+    "Full Name One": "Role or title",
+    "Full Name Two": "Role or title"
+  },
+  "logo_words": ["Your Brand"],
+  "emphasis": [],
+  "pronunciations": {}
+}

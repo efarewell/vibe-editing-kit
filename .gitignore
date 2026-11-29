@@ -1,0 +1,6 @@
+models/
+__pycache__/
+*.pyc
+.DS_Store
+_edit/
+*_work/
