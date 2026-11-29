@@ -81,7 +81,7 @@ The owner reviews every episode. Nothing goes to full quality until they have wa
 
 **10. Apply notes.** `notes --text "..."` applies plain "cut N seconds" notes and prints the shots, words and silences around the rest. Then one small command per note; the table is in `reference/notes.md`. Re-proof: only touched parts re-render. Repeat until approved.
 
-**11. The open and titles.** After the cut is approved, read `reference/open.md`. Choose trailer lines from `script`, show the owner the list, then `trailer`, `open`, `titles`, and one more proof.
+**11. The open and titles.** After the cut is approved, read `reference/open.md`. The trailer is an editorial decision, not a mechanical step: read the whole transcript, list candidates, choose six lines that build, and show the owner the list with a reason for each before you run anything. Then `trailer`, `open`, `titles`, and one more proof.
 
 **12. Deliver.** `export` writes the timeline for Final Cut Pro, Premiere Pro and DaVinci Resolve (`--editor fcp|premiere|resolve|all`). Run `final` only when the owner asks for a rendered file, and tell them a long episode renders slowly without graphics acceleration.
 

@@ -12,16 +12,29 @@ The two splashes must never be the same clip. The brand checker enforces it.
 
 ## Choosing trailer lines
 
-Read the transcript (`script`) with one question: which six lines would make a stranger stay?
+The trailer is the most important editorial decision in the episode. It decides whether a stranger stays. The tool will cut any lines you hand it, so the thinking has to happen before the command. Never build a trailer from convenient or placeholder lines, not even for a test: a trailer of irrelevant clips tells the owner nothing about whether the open works.
 
-- Each line stands alone and is a whole sentence or a clean clause.
-- Alternate speakers so the viewer meets everyone.
-- Raise questions the episode answers. Do not give away the best answer.
+**1. Read the whole transcript first.** Every minute, with one question: which lines would make a stranger stay? Do not pick from the first ten minutes because they are the first ten minutes.
+
+**2. List at least twelve candidates,** each with its time, speaker and one line on why it earns a place. A candidate:
+
+- stands alone, as a whole sentence or a clean clause, with no "it" or "that" pointing at something the viewer hasn't heard
+- carries a stake, a confession, a belief stated plainly, or a turn
+- is in the speaker's own strongest delivery, not a hedge or a wind-up
+
+**3. Choose six and put them in an order that builds.** The order is not the order they were spoken.
+
+- Open on a conviction: a belief stated with force.
+- Follow with the cost or the fear underneath it.
+- Alternate speakers, so the viewer meets everyone.
+- Raise the questions the episode answers. Do not give away the best answer.
 - End on a button: the line that lands hardest, short enough to remember.
-- Leave out anything the speaker would not want as their headline. A vulnerable admission can live in the episode without being the hook. When in doubt, ask the owner.
-- Aim for about 28 seconds across six lines. The tool warns outside 15 to 45.
 
-Show the owner the list with times before building it.
+**4. Leave out anything the speaker would not want as their headline.** A vulnerable admission can live in the episode without being the hook. Anything about health, family loss or a marriage ending gets the speaker's or the owner's yes before it goes in a trailer.
+
+**5. Show the owner the six lines, in order, with the reason for each,** before building anything. Aim for about 28 seconds. The tool warns outside 15 to 45.
+
+A trailer that works reads like a small argument when you say the six lines aloud: a belief, what it costs to live without it, and why you can't do it alone.
 
 ## Building it
 
