@@ -20,7 +20,7 @@ These came out of a month of real editing with an AI: every rule in them was lea
 
 ## Set up
 
-    git clone <this repository>
+    git clone https://github.com/efarewell/vibe-editing-kit.git
     cd vibe-editing-kit
     ./setup.sh
 
