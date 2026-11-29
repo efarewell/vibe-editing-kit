@@ -5,7 +5,7 @@ description: Edit a multi-camera podcast (two or three speakers) into a finished
 
 # Long-form podcast editing
 
-Part of the Vibe Editing Kit by Eric Farewell.
+Part of Vibe Video by Eric Farewell.
 
 Turns a folder of podcast recordings (one file per camera, usually one mic per speaker) into:
 

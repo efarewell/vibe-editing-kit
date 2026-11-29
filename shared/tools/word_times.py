@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""word_times.py - time every word of a clip against the clip's own audio. Vibe Editing Kit by Eric Farewell.
+"""word_times.py - time every word of a clip against the clip's own audio. Vibe Video by Eric Farewell.
 
     python3 word_times.py --video clip.mp4 --out words.json [--transcript verbatim.txt] [--recipe recipe.json]
 

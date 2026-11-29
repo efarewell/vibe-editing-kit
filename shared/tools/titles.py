@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""titles.py - name titles (lower thirds) and the episode caption. Vibe Editing Kit by Eric Farewell.
+"""titles.py - name titles (lower thirds) and the episode caption. Vibe Video by Eric Farewell.
 
 One renderer for long-form episodes and vertical shorts, so a speaker's title looks the same
 everywhere. All styling comes from the brand pack.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""edl_plan_example.py - the shape of a testimonial plan. Part of the Vibe Editing Kit by Eric Farewell.
+"""edl_plan_example.py - the shape of a testimonial plan. Part of Vibe Video by Eric Farewell.
 
 Everything here is invented: the people, the times and the file names. Copy this file to your work
 folder as edl.py and replace every line with your own. Run it with WORK set and it writes edl_<cut>.json.

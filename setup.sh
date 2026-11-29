@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Vibe Editing Kit setup: Python packages and the speech models. Safe to run again; it skips what is already there.
+# Vibe Video setup: Python packages and the speech models. Safe to run again; it skips what is already there.
 #   ./setup.sh            everything
 #   ./setup.sh longform   only what one skill needs (longform | reel | testimonial)
 set -euo pipefail

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""transcribe_clips.py - plain transcript of finished clips, in 25 second pieces. Vibe Editing Kit by Eric Farewell.
+"""transcribe_clips.py - plain transcript of finished clips, in 25 second pieces. Vibe Video by Eric Farewell.
 
     python3 transcribe_clips.py clip1.mp4 [clip2.mp4 ...]
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""render_all.py - testimonial renderer. Part of the Vibe Editing Kit by Eric Farewell.
+"""render_all.py - testimonial renderer. Part of Vibe Video by Eric Farewell.
 
 Renders each cut (long, short, extended; horizontal and vertical) from edl_{name}.json + srcmeta.json.
 Copy it to the project root, where the interview file and footage live, and run it from there.
@@ -37,7 +37,7 @@ def log(msg):
 
 SRCMETA = json.load(open(ROOT / "srcmeta.json"))
 # the brand pack decides the whole look: logo, fonts, accent colour, web address, emphasis words
-KIT_DIR = os.environ.get("KIT_DIR") or sys.exit("Set KIT_DIR to the vibe-editing-kit folder")
+KIT_DIR = os.environ.get("KIT_DIR") or sys.exit("Set KIT_DIR to the Vibe Video folder")
 sys.path.insert(0, str(Path(KIT_DIR) / "shared" / "tools"))
 import brand as _brand
 BRAND = _brand.require(os.environ.get("BRAND") or sys.exit("Set BRAND to your brand pack folder"), _brand.NEEDS["testimonial"])

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""brand.py - load and check a brand pack. Part of the Vibe Editing Kit by Eric Farewell.
+"""brand.py - load and check a brand pack. Part of Vibe Video by Eric Farewell.
 
 A brand pack is a folder holding brand.json plus the files it names (logos, fonts, splash,
 sting). The kit has no built-in look: every render reads the brand pack, and nothing renders

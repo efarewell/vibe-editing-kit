@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""reel.py - part of the Vibe Editing Kit by Eric Farewell.
+"""reel.py - part of Vibe Video by Eric Farewell.
 
 Turn one talking-head video + its verbatim transcript into a finished, branded vertical reel.
 

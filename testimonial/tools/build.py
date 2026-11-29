@@ -1,4 +1,4 @@
-"""build.py - part of the Vibe Editing Kit by Eric Farewell.
+"""build.py - part of Vibe Video by Eric Farewell.
 
 Resumable build driver (each step fits in one bounded shell call).
   python3 build.py shots  <cut> <h|v> <suffix> <seconds>   render shots until the deadline (cached per shot)

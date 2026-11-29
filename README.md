@@ -1,4 +1,4 @@
-# Vibe Editing Kit
+# Vibe Video
 
 By Eric Farewell. [ericfarewell.com](https://ericfarewell.com)
 
@@ -27,6 +27,19 @@ These came out of a month of real editing with an AI: every rule in them was lea
 That installs the Python packages and downloads the speech models (about 1 GB). Then build your brand pack and check it:
 
     python3 shared/tools/brand.py check <your brand pack folder>
+
+## Start by pasting this
+
+You don't need to read the tools. Give your assistant this, with your own folder paths:
+
+    I want to use Vibe Video to edit a video. The kit is in <path to this folder>.
+    Read README.md and shared/SPINE.md first, then the SKILL.md for the job:
+    longform for a multi-camera podcast, reel for one talking-head clip,
+    testimonial for interviews plus event footage.
+    My footage is in <path to footage>. My brand pack is in <path to brand pack>.
+    Check the brand pack before anything else and tell me in plain words what is missing.
+    Do every step yourself, tell me how long each stage will take, and show me a
+    proof before you make anything final.
 
 ## Use
 

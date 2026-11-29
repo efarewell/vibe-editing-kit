@@ -5,7 +5,7 @@ description: Build an uplifting retreat or event video from a footage folder. Si
 
 # Retreat and event testimonial videos
 
-Part of the Vibe Editing Kit by Eric Farewell.
+Part of Vibe Video by Eric Farewell.
 
 Builds a testimonial video from a folder of mixed footage: interviews cut into a story, full-screen footage of the experience, music, captions and the brand end card. Delivers a long form (about 2 to 2.5 minutes) and a short form (about 45 to 50 seconds), each in 16:9 and 9:16, and on request an extended cut of 4 to 5 minutes.
 

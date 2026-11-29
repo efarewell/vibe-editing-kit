@@ -5,7 +5,7 @@ description: Turn one talking-head video, or one moment cut from a podcast, into
 
 # Short-form reels
 
-Part of the Vibe Editing Kit by Eric Farewell.
+Part of Vibe Video by Eric Farewell.
 
 Turns one vertical talking-head clip into a finished reel for Instagram, Facebook, TikTok and YouTube Shorts: the speaker the whole way, captions that match every word, a name title and logo once the opening line has landed, and a short end card.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""edl_engine.py - the testimonial edit engine. Part of the Vibe Editing Kit by Eric Farewell.
+"""edl_engine.py - the testimonial edit engine. Part of Vibe Video by Eric Farewell.
 
 The edit is written as a plan (see edl_plan_example.py): the voice pieces, the b-roll library and
 the cuts. This engine turns a plan into edit lists the renderer reads, and enforces the rules that

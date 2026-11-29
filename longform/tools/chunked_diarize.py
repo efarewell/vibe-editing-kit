@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""chunked_diarize.py - part of the Vibe Editing Kit by Eric Farewell.
+"""chunked_diarize.py - part of Vibe Video by Eric Farewell.
 
 Resumable, identity-stable speaker diarization for long shared-mic recordings.
 

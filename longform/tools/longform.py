@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""longform.py - multi-camera podcast editor. Part of the Vibe Editing Kit by Eric Farewell.
+"""longform.py - multi-camera podcast editor. Part of Vibe Video by Eric Farewell.
 
 Every step is resumable and fits in short work sessions: run a command again until it
 prints DONE. All state lives in <episode folder>/_edit/. Times the user gives are
