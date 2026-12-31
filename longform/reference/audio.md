@@ -45,7 +45,24 @@ Each close-up camera's mic hears everyone at similar volume. If the transcript s
 
 ## 7. Coughs and throat clears
 
-Speech models drop them, so the transcript will not show them. Sweep each mic for loud bursts no transcribed word covers, confirm on camera, and remember laughter often scores as a cough. Duck the cough on its own mic, keep the other voices, and cover the splice with the wide or an engaged listener.
+The owner should never have to flag one. Find them before the first proof, on every episode.
+
+Speech models leave them out, so the transcript will not show them and a word-based pass misses nearly all. Find them by sound, on each person's own mic:
+
+1. List every stretch of the cut where that mic is loud and no transcribed word from its owner sits under it.
+2. Look at each as a spectrogram, large. `ffmpeg -ss <start> -t 6 -i _edit/audio/<mic>.wav -lavfi showspectrumpic=s=1200x400:legend=0 sheet.png` draws one.
+   - A throat clear is a row of three to six sharp vertical stripes at full height, or a smooth full-height block of noise a quarter of a second long.
+   - A cough is a very loud burst, a rough "ahem", or a run of breathy bursts under the other person.
+   - "Mm-hmm" is neat horizontal lines in one or two blobs. A laugh is evenly repeated blobs. Leave those.
+   - If a listener's sound is not clearly a word, an "mm-hmm" or a laugh everyone shares, treat it as a cough.
+3. Confirm on camera, then fix every one:
+   - **In the speaker's own pause:** cut the whole pause and cover the splice with about three seconds of the wide, or with the listener's close-up when they are giving a big reaction right then. If the person coughing would be seen coughing on the wide, use a close-up of someone else.
+   - **On a listener's mic while someone else talks:** that mic needs to come down over the cough. This version has no command for it, so mark the time for the owner to lower in their editor, or cut the moment when the talk allows.
+   - **A listener's cough during the speaker's pause** bleeds into the speaker's mic too. Lowering one mic is not enough: cut the pause.
+   - **When a cough ends an answer,** bring the next speaker in earlier.
+4. Check the sound and the picture of the finished proof at each fix.
+
+Visible or audible laughter right where a cut lands is a different problem. A cover shot does not fix it, because the sound is still there. Cut the whole span and land on the person composed.
 
 ## 8. Recorded intros
 
@@ -54,3 +71,22 @@ The first take of an intro recorded at the end of a session is often a false sta
 ## 9. Frame grid
 
 Every time in the cut is snapped to the frame grid before rendering. Unsnapped shot lengths make picture and sound round differently and drift apart by a few frames inside long spans.
+
+## 10. Hum
+
+A bad ground puts a steady buzz at the mains frequency and its multiples under one mic for a whole recording. Before the first proof, look at a spectrogram of a quiet stretch of every mic: hum is a stack of thin, perfectly horizontal lines that never moves. More than about 10 dB above the room is audible. Clean the original recording, then rebuild the mix. After cleaning, compare every half second with the raw mic: the cleaned file must never have more buzz than the original. A remover that judges by the loudness of the whole moment can mistake a quiet "s" for hum and spray buzz back into speech.
+
+## 11. Short responses and ghosts
+
+The gate holds a mic down while its owner is quiet, so a short "mm-hmm" or "yeah" can be heard only faintly, through the other person's mic. It sounds sloppy. Find every short voiced response and make sure that person's own mic is up for it.
+
+For the same reason, never silence a real word or response on one mic alone. It stays as a ghost in the other mic. Keep it, with its own mic up, or cut the moment.
+
+## 12. The end
+
+An episode never ends on a breath in, a cough, or the start of the next word. Check every mic after the last word: let the last response or laugh finish, leave about a second of air, and cut before anything else starts. No fade.
+
+## 13. The finished mix runs behind the mic files
+
+The mix can sit a few hundredths of a second later than the per-mic files, and the gap grows through a long recording (about an eighth of a second after an hour in one case). A cut point measured on a mic file and applied to the mix lets a sliver of the next word through. Measure the gap between the mic files and the finished mix first, and convert every time before cutting. Then check the join in the finished file.
+

@@ -6,12 +6,27 @@ Four skills that let you hand an AI a folder of footage, get back a finished, re
 
 | Skill | You give it | You get back |
 | --- | --- | --- |
-| `longform` | A multi-camera podcast recording | A proof to mark up, a trailer open, name titles, a timeline for your editor, shorts |
-| `reel` | One talking-head video, or a moment from a podcast | A captioned vertical reel with a name title and end card |
+| `longform` | A multi-camera podcast recording, or one long recording that works through several questions | A proof to mark up, a trailer that tells one story, name titles, a timeline for your editor, shorts. One episode, or several from one recording |
+| `reel` | One talking-head video, or a moment from a podcast | A captioned vertical reel with a name title and end card, checked against its own sound before you see it |
 | `testimonial` | Sit-down interviews plus footage from a retreat or event | Long, short and extended cuts, horizontal and vertical |
 | `publish` | A finished, approved video | Titles and descriptions, the podcast episode, the video upload, and shorts on a schedule |
 
-These came out of a month of real editing with an AI: every rule in them was learned from a note on an actual cut.
+These came out of nearly two months of real editing with an AI. Every rule in them was learned from a note on an actual cut.
+
+## What changed in December 2026
+
+I spent December cutting a new batch of episodes and shorts with this kit, and I found myself giving the same notes again and again. Most of them were already written down, but they hadn't been read before the next cut was made. This update is built around that lesson.
+
+- **The notes get read first, all of them.** There is now one page of rules that wins, the learnings file, and a notes file for each recording (`shared/NOTES-template.md`).
+- **A gate comes before I see anything.** `longform/tools/check_episode.py` checks an episode and `reel/tools/check_short.py` checks a short, so the first version I watch is meant to be the last.
+- **A note on one clip is a note on all of them.** When I flag a mistake once, the assistant looks for it in every piece cut from that recording.
+- **Trailers tell one story** in whole sentences, each caused by the one before it. Six strong lines stacked together sounded braggy to me and told a stranger nothing.
+- **Coughs and throat clears are found by sound** before I hear them, because transcripts leave them out.
+- **Shorts are finished stories,** usually 45 to 90 seconds, that start and end on a whole thought.
+- **One long recording can become several episodes.** See `longform/reference/midlength.md`.
+- **The cut gets a tidy-up pass.** `longform/tools/audit_edit.py` takes out fillers, empty cutaways, camera flicker and jumps.
+
+`TESTS.md` says what was tested and how.
 
 ## Your first edit with Claude
 
@@ -62,7 +77,7 @@ You don't need to read the tools. Give your assistant this, with your own folder
 
 ## Use
 
-Point your assistant at the skill folder for the job and at your footage. Each skill's `SKILL.md` tells the assistant what to do, and `shared/SPINE.md` holds the method all three share. Start a copy of `shared/LEARNINGS-template.md` for each skill. The assistant reads it first every session and adds to it every time you give a note, which is how the kit learns your taste.
+Point your assistant at the skill folder for the job and at your footage. Each skill's `SKILL.md` tells the assistant what to do, and `shared/SPINE.md` holds the method they share. Start a copy of `shared/LEARNINGS-template.md` for each skill and a copy of `shared/NOTES-template.md` for each recording. The assistant reads both in full before every session and writes in them every time you give a note, which is how the kit learns your taste and how a note given once stays given.
 
 ## Editors
 
@@ -76,11 +91,12 @@ The long-form skill writes one cut as a timeline for Final Cut Pro, Premiere Pro
 
 If Resolve refuses the `.fcpxml`, import the Premiere `.xml` instead. Resolve reads both.
 
-## What is not in version one
+## What is not in this version
 
 - B-roll in reels and long-form episodes
 - Travel videos without sit-down interviews
 - Posting on its own. The publish skill prepares everything and stops at the last click; you say yes
+- Some of the method is written down and not yet built into the tools: lowering one microphone over a cough, removing hum, a trailer that drifts and cuts to the beat of its music, a logo watermark, and an end screen that asks a question. The references say how each is done and what to do in your editor meanwhile
 
 If setup stops or a cut comes back wrong, [report it on the Issues page](https://github.com/efarewell/vibe-editing-kit/issues). Include the step you reached and what happened.
 

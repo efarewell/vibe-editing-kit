@@ -431,7 +431,7 @@ def render(recipe_path):
             last = f'g{k}'
     fc_v.append(f"[{last}]subtitles={ass}:fontsdir={brand['_dir'] / 'fonts'},fps=30000/1001,settb=1001/30000,format=yuv420p[sv]")
     fc_v.append(f"[1:v]scale=1080:1920,fps=30000/1001,format=yuv420p,trim=0:{cs + 0.45},setpts=PTS-STARTPTS,settb=1001/30000[card]")
-    xfd = 0.45  # crossfade duration; offset must leave this much real buffer before the talking video ends,
+    xfd = max(0.04, float(R.get('end_xfade_secs', 0.45)))  # crossfade into the end card (recipe: end_xfade_secs). Set it to the silence after the last word so the card never starts while they are still talking. The offset must leave this much real buffer before the talking video ends,
     # or xfade runs out of stream-0 frames mid-transition and the whole output truncates there.
     fc_v.append(f"[sv][card]xfade=transition=fade:duration={xfd}:offset={max(0.0, total - xfd):.3f}[vout]")
     cmd_v = ['ffmpeg', '-v', 'error', '-y', '-reinit_filter', '0', '-i', str(head), '-loop', '1', '-t', f'{cs + 1:.2f}', '-i', str(card),

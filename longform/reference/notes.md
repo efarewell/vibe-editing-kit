@@ -1,5 +1,7 @@
 # Applying notes
 
+Write every note into the recording's `_edit/NOTES.md` the moment it arrives: the owner's words, the date, the file and the time. That file is read in full at the start of every session and checked line by line, in the rendered file, before anything goes back. It is how a note given once stays given.
+
 The owner's times are always proof times: what their player showed on the version they watched. The tool maps them to the footage, including the length of the open. After several edits in a row, keep anchoring to the version they watched.
 
 | Note | Command |
@@ -16,6 +18,9 @@ Never re-read the whole transcript for a note. `context --at` prints what you ne
 ## Reading notes well
 
 - Several notes are often one root cause. Fix the rule, then check the whole episode for the same thing.
+- A note on one episode is a note on all of them. Look for the same mistake in every episode and short from that recording, in the same pass, before replying.
+- Some notes name a sound the transcript doesn't show: a stumble, a thump, a laugh. Look for it by sound and on the picture. If it still can't be found, say so for that one note, show the owner the lines around it so they can mark the spot, and keep going with the rest.
+- "Still repeats" usually means the speaker said a thought weakly, then said it again better. Cut the first phrasing whole and land on the second.
 - When a note says a problem is everywhere, scan for every instance and report the count.
 - When something could go either way (charming or cuttable), keep it, say you kept it, and ask.
 - Say plainly which bits you cut and why.
@@ -35,6 +40,10 @@ At 23.976 frames per second, an editor's `HH:MM:SS:FF` counts 24 frames per nomi
     real seconds = (HH*3600 + MM*60 + SS) * 24 + FF, then multiplied by 1001 / 24000
 
 By 36 minutes the naive reading is 2.2 seconds early.
+
+## Mapping a time to the footage
+
+`context --at` does it for you. If you ever do it by hand, walk the live shot list and add up each shot's length until you reach the time, then check the answer against a real shot boundary. A quick formula that lands a second off does not crash; it splices mid-word.
 
 ## After every repair
 

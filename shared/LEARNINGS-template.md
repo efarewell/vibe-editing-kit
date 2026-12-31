@@ -1,8 +1,16 @@
 # Learnings
 
-Read this first, every session. The owner's rulings outrank every default in the skill. Add new ones at the bottom of the right section: dated, one line, written as a rule. Copy this file into your own kit folder once and keep it there; it is yours and never ships back.
+Read this first, every session, to the last line. The owner's rulings outrank every default in the skill. Copy this file into your own kit folder once and keep it there; it is yours and never ships back.
 
-## The owner's rulings
+## The rules (one page, current)
+
+The owner's rules as they stand today, grouped by what they apply to. This section wins over everything below it. When a ruling changes, change the line here. Do not add a second line that disagrees with the first.
+
+- (the rule, in one line)
+
+## The owner's rulings (dated log)
+
+History. Add new ones at the bottom: dated, one line, written as a rule. When a ruling changes a rule above, change the rule too.
 
 - (date): (the rule, in one line)
 

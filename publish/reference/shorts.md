@@ -61,3 +61,19 @@ On Instagram, the person speaking can be invited as a collaborator so the post a
 ## Recording
 
 `python3 <kit>/publish/tools/manifest.py add --file <file> --where <platforms> --at <time> --id <post id>` for every post created. Then `manifest.py list` is the queue, and the audit can tell you what has not gone out yet.
+
+## Every platform, every time
+
+- Put every short on every platform in the plan, YouTube Shorts included, on the same day. A scheduler set up for some platforms and not others drops the rest silently; one account went six weeks with no Shorts before anyone noticed.
+- After each post time, read the scheduler's statuses and repost anything marked as an error. A disconnected account fails quietly.
+- A short with a known person in it goes out as a collaboration with that person where the platform allows. On the account this kit grew up on it was the single biggest lever on reach.
+
+## What the numbers taught one account
+
+Yours will differ, so check them monthly.
+
+- The first three seconds decide it. The clips that did best lost about a third of viewers there; the weakest lost more than half.
+- Clips that open on a person, a room or a stake ran three to four times a typical clip. Clips that open on a principle sank.
+- One picture a viewer will remember earns the save.
+- A title states the person's problem or the clip's image in plain words, never a vague question.
+- On teaching clips, asking for the save drew more saves than asking for a share.

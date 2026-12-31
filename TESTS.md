@@ -1,6 +1,6 @@
 # What has been tested
 
-Version one, built 2026-11-29. This is an honest record, so you know what to trust and what to try first.
+Version one was built 2026-11-29. The December update was built 2026-12-30. This is an honest record, so you know what to trust and what to try first.
 
 ## Tested and passing
 
@@ -22,7 +22,11 @@ Version one, built 2026-11-29. This is an honest record, so you know what to tru
 | Publish: podcast audio | A finished video became a tagged MP3 with art at -16.3 LUFS and -1.5 dBFS true peak. Non-square art is refused |
 | Publish: post record | Added, held and listed a post in the manifest. The shorts audit reads it |
 | Publish: caption file | An .srt written for a full 38 minute cut, with times starting after the open |
-| Privacy | No names, places, accounts or local paths from the source project remain in any file |
+| Episode gate (added 2026-12-30) | Run beside the working gate it came from on seven real episodes cut from one recording. Every measured finding matched apart from three: two depend on features the working tool has and this copy does not, and one came from how the test converted that tool's trailer format. On a made-up episode it caught a planted flash, a wrong person on screen and production talk, then printed READY once they were fixed and the looked-at record was filled in. A blank record is refused |
+| Edit audit (added 2026-12-30) | Its report on those seven real episodes was identical to the working tool's, line for line. On the made-up episode it covered a same-camera jump with the wide |
+| Shorts gate (added 2026-12-30) | Passed a real 95 second short that the working gate had passed, with captions within 0.06 seconds of the speech. On test clips built from sample speech it passed two clean ones (one caption per phrase, and one event per spoken word) and failed five with planted mistakes: a fragment before the first word, sound after the last word, a clip cut off mid-word, a missing caption word, and captions 0.7 seconds late |
+| Reel: end card fade | `end_xfade_secs` is the same line the working tool has used since 2026-12-12. Not rendered again in this copy |
+| Privacy | No names, places, accounts or local paths from the source project remain in any file. Swept again on 2026-12-30 |
 
 ## Not yet tested
 
@@ -31,6 +35,9 @@ Version one, built 2026-11-29. This is an honest record, so you know what to tru
 - **The early long-form steps** (probe, sync, audio, turns, transcribe, plan) in this copy. They are unchanged from the working tool apart from where the speech models live.
 - **A full testimonial render** through `build.py` with a new brand pack. The pieces that changed were tested one by one.
 - **A second splash-free path.** An episode with no trailer and no intro has no open, which is the behavior from before this version.
+
+- **The December written rules as a whole.** The trailer method, the sound check, the several-episodes page and the event promo section were learned on real work and written down here. Where a rule has no tool behind it in this copy, the skill says so. Nobody has yet followed these pages cold, start to finish, on a new recording.
+- **The gates on other people's footage.** They were tested on one show's recordings and on made-up cases. Different rooms, microphones and caption styles may trip them.
 
 - **The publish steps on live accounts.** The podcast and scheduler guidance comes from publishing real episodes and a real batch of shorts by hand and through a scheduler, before this kit existed. The video host steps in `publish/reference/video.md` are general practice and have not been run with this kit.
 

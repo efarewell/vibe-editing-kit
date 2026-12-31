@@ -27,13 +27,27 @@ A transcript of a long recording times words by spreading each sentence across i
 | `keep_sentences` | A list of sentence numbers, or `"all"` |
 | `start_at_word` | Open on this word, skipping what comes before |
 | `spans` | Exact `[start, end]` source times per kept stretch. Set by `word_times.py --recipe` |
-| `keep_pause` | Pauses longer than this are tightened to it. Default 0.22 |
+| `keep_pause` | Pauses longer than this are tightened to it. Default 0.22. Use about 1.0 for podcast footage, where a quarter second chops natural pauses into jump cuts |
 | `excise` | `[start, end]` ranges to cut out regardless of silence: a cough, a stumble |
 | `mute` | `[start, end]` ranges to silence in place. Pair with starring the word in `words.json` |
 | `title` | `{"name": "...", "role": "...", "start": 0.8, "secs": 4.8, "logo": true}`. Role defaults to the brand pack's |
 | `end_card_secs` | Length of the end card |
+| `end_xfade_secs` | Length of the fade into the end card, default 0.45. Set it to the silence after the last word so the card never starts while the speaker is still talking |
+
+## The gate
+
+`tools/check_short.py <finished file>` listens to the finished short and compares it with the captions on screen. Deliver only on PASS.
+
+- It reads `head.mov` and `captions.ass` from the `<name>_work` folder beside the file. If you move the work folder, pass `--head` and `--captions`.
+- Edge checks use `head.mov`, the cut before the loudness pass, because that pass lifts room tone and hides a fragment.
+- When it reports a word spoken but not captioned, the speaker usually said something the transcript smoothed over: a restart, a repeated word, an "and" at the head. Decide whether it belongs. Cut it with `excise`, or add it to `words.json` and render again.
+- When it lists repeated words, read the transcript. Said twice on purpose is fine. Said twice by accident is a stammer to cut.
 
 ## Known traps
+
+- **A master transcript can hide what was really said.** A speaker starts a phrase, stops and restarts, and only the clean take is written down. The audio still holds the stammer, so every caption after it runs late and the offset grows. Time the words from the clip itself and read the difference.
+- **A word next to a cut can vanish from the captions.** After re-timing, a word whose time straddles an `excise` range is dropped. Clamp its end to the start of the range, or its start to the end.
+- **A wide listen is not proof a stammer is gone.** The model tidies "or, or, or" into one "or" when it has context. Check a tight crop and the loudness.
 
 - **A caption word goes missing.** A silence inside one word's own time bounds, longer than `keep_pause`, gets squeezed and can swallow the word. Find the silence around the missing word and set `keep_pause` just above its length, after checking that the change doesn't skip a real pause elsewhere.
 - **A mute can click.** It is a hard silence. Say so when you deliver, since you cannot hear it.

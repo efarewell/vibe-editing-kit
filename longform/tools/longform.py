@@ -19,7 +19,7 @@ Commands (all take --ep <episode folder>; most take --section N, default 1):
   notes        read the owner's timecoded notes, apply the simple ones, show context for the rest
   cut / cam / silence / undo    small edits to the cut
   titles       place a name title on each speaker's first sustained close-up
-  trailer      build the cold open from a handful of the episode's best lines
+  trailer      build the cold open: one short story told in whole lines from the episode
   open         add a recorded intro; the order is trailer, splash, intro, sting, episode
   proof        low-res review video (only changed parts re-render)
   final        full-quality video
@@ -1219,7 +1219,7 @@ def cmd_trailer(ep, a):
     if a.music:
         if not Path(a.music).exists(): sys.exit(f'music file not found: {a.music}')
         o['music'] = str(Path(a.music).expanduser().resolve())
-    if not 15 <= total <= 45: print(f'NOTE: the trailer runs {total:.0f}s. About 28 seconds in six lines is the target.')
+    if not 25 <= total <= 55: print(f'NOTE: the trailer runs {total:.0f}s. About 30 to 50 seconds of whole thoughts is the target.')
     _save_open(ep, edl, f'trailer {count} lines {total:.1f}s')
     print(f'DONE trailer: {count} lines, {total:.1f}s' + ('' if o.get('music') else ' (no music bed: pass --music <file> to add one)'))
 

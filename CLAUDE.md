@@ -6,4 +6,4 @@ Choose the skill that fits and read its SKILL.md. If the footage doesn't fit any
 
 Before downloading models, find out whether the owner has their brand files. Use shared/brand-pack-template/README.md to help them gather what is missing, starting with one concrete item. Never borrow another brand's look. Nothing renders until their own pack passes the check.
 
-Check prerequisites in the terminal that will run the edit. Tell the owner what needs installing and ask before installing it. Run setup.sh for the chosen skill and check the pack with shared/tools/brand.py. Handle the commands yourself. Show a proof, ask what to change, and wait for the owner's approval before the final render.
+Check prerequisites in the terminal that will run the edit. Tell the owner what needs installing and ask before installing it. Run setup.sh for the chosen skill and check the pack with shared/tools/brand.py. Handle the commands yourself. Run the skill's gate before you show a proof. Write each note the owner gives into the recording's notes file (shared/NOTES-template.md), ask what to change, and wait for the owner's approval before the final render.
