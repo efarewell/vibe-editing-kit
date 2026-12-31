@@ -15,7 +15,7 @@ These came out of nearly two months of real editing with an AI. Every rule in th
 
 ## What changed in December 2026
 
-I spent December cutting a new batch of episodes and shorts with this kit, and I found myself giving the same notes again and again. Most of them were already written down, but they hadn't been read before the next cut was made. This update is built around that lesson.
+I spent December cutting a new batch of episodes and shorts with the working tools this kit is drawn from, and I found myself giving the same notes again and again. Most of them were already written down, but they hadn't been read before the next cut was made. This update is built around that lesson.
 
 - **The notes get read first, all of them.** There is now one page of rules that wins, the learnings file, and a notes file for each recording (`shared/NOTES-template.md`).
 - **A gate comes before I see anything.** `longform/tools/check_episode.py` checks an episode and `reel/tools/check_short.py` checks a short, so the first version I watch is meant to be the last.
